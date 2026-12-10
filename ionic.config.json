@@ -1,0 +1,7 @@
+{
+  "name": "gestion-urbana-mobile",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
